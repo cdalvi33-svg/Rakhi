@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Rakhi Verification</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header>
+
+            <div class="logo">
+                RAKHI<span>CONNECT</span>
+            </div>
+
+            <div class="status">
+                <span class="dot"></span>
+                SECURITY ONLINE
+            </div>
+
+        </header>
+
+
+        <main>
+
+            <div class="badge">
+                RAKHI SECURITY PROTOCOL
+            </div>
+
+
+            <h1>
+                Connection <span>Verified</span>
+            </h1>
+
+
+            <p class="subtitle">
+                Digital Rakhi authentication successful.
+            </p>
+
+
+            <div class="verification-card">
+
+                <div class="verified-icon">
+                    ✓
+                </div>
+
+
+                <div class="verified-status">
+                    CONNECTION VERIFIED
+                </div>
+
+
+                <div class="details">
+
+                    <div class="detail-row">
+
+                        <span>SISTER</span>
+
+                        <strong id="verifySister">
+                            VERIFYING...
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-row">
+
+                        <span>BROTHER</span>
+
+                        <strong id="verifyBrother">
+                            VERIFYING...
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-row">
+
+                        <span>RAKHI ID</span>
+
+                        <strong id="verifyId">
+                            VERIFYING...
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-row">
+
+                        <span>STATUS</span>
+
+                        <strong class="active">
+                            ● ACTIVE
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="digital-rakhi">
+
+                    ❤️
+
+                    <h2>
+                        DIGITAL RAKHI ACTIVE
+                    </h2>
+
+                    <p>
+                        Distance cannot break a secure bond.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </main>
+
+
+        <footer>
+
+            RAKHI CONNECT // SECURITY SYSTEM // 2026
+
+        </footer>
+
+    </div>
+
+
+    <script>
+
+        const params =
+            new URLSearchParams(window.location.search);
+
+
+        const sister =
+            params.get("sister");
+
+        const brother =
+            params.get("brother");
+
+        const rakhiId =
+            params.get("id");
+
+
+        document.getElementById("verifySister")
+            .textContent = sister || "UNKNOWN";
+
+
+        document.getElementById("verifyBrother")
+            .textContent = brother || "UNKNOWN";
+
+
+        document.getElementById("verifyId")
+            .textContent = rakhiId || "INVALID";
+
+
+    </script>
+
+</body>
+
+</html>
